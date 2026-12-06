@@ -85,6 +85,5 @@ datasheet_config:
   - tt_um_schoeberl_undecided
   - tt_um_wokwi_455291654653337601
 
-  # include:
-    # - docs/chip_map.typ
-    # - docs/funding.typ
+  include:
+    - docs/chip_map.typ
